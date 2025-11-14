@@ -1,0 +1,6 @@
+@feladat1114_HostAddress = http://localhost:5248
+
+GET {{feladat1114_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
